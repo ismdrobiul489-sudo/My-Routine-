@@ -1,0 +1,29 @@
+#monday-routine td:first-child {
+  width: 25%;
+}
+
+/* Light green highlighting for current routine */
+.current-routine-highlight {
+  background-color: #dcfce7 !important; /* Light green background */
+  border-left: 4px solid #22c55e !important; /* Green left border */
+  transition: background-color 0.3s ease, border-left 0.3s ease;
+}
+
+/* Dark mode support for routine highlighting */
+@media (prefers-color-scheme: dark) {
+  .current-routine-highlight {
+    background-color: #14532d !important; /* Dark green background for dark mode */
+    border-left: 4px solid #4ade80 !important; /* Lighter green border for dark mode */
+  }
+}
+
+@media (max-width: 412px) {
+  .min-w-full th,
+  .min-w-full td {
+    font-size: 0.75rem; /* Smaller font size for mobile */
+    padding: 0.5rem 0.25rem; /* Adjust padding */
+  }
+  .checklist-score {
+    width: 3rem; /* Smaller width for score input */
+  }
+}

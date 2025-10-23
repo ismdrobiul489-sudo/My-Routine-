@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html class="light" lang="bn"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>আজকের রুটিন</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&amp;family=Noto+Sans+Bengali:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#40916c",
+            "background-light": "#fdfdfd",
+            "background-dark": "#112119",
+            "header-text": "#2d6a4f",
+            "accent": "#40916c",
+            "row-light": "#ffffff",
+            "row-dark": "#f0f0f0",
+          },
+          fontFamily: {
+            "display": ["'Noto Sans Bengali'", "Manrope", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    :root {
+      --checkbox-tick-svg: url('data:image/svg+xml,%3csvg viewBox=%270 0 16 16%27 fill=%27%23ffffff%27 xmlns=%27http://www.w3.org/2000/svg%27%3e%3cpath d=%27M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z%27/%3e%3c/svg%3e');
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<header class="bg-background-light dark:bg-background-dark sticky top-0 z-10">
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="text-header-text flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</div>
+<h2 id="current-date" class="text-header-text text-xl font-bold leading-tight tracking-[-0.015em] flex-1 text-center"></h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-header-text gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-3xl">notifications</span>
+</button>
+</div>
+</div>
+<div class="flex justify-between items-center px-4 py-2 text-sm text-gray-500 dark:text-gray-400">
+<button class="font-medium text-gray-700 dark:text-gray-300" id="saturday-btn">শনি</button>
+<button class="font-medium text-gray-700 dark:text-gray-300" id="sunday-btn">রবি</button>
+<button class="font-medium text-gray-700 dark:text-gray-300" id="monday-btn">সোম</button>
+<button class="font-medium text-gray-700 dark:text-gray-300" id="tuesday-btn">মঙ্গল</button>
+<button class="font-bold text-accent dark:text-accent" id="wednesday-btn">বুধ</button>
+<button class="font-medium text-gray-700 dark:text-gray-300" id="thursday-btn">বৃহঃ</button>
+<button class="font-medium text-gray-700 dark:text-gray-300" id="friday-btn">শুক্র</button>
+</div>
+</header>
+<div class="px-4 space-y-2 pb-24 pt-6">
+<div id="saturday-routine" class="routine-container hidden">
+            <h3 id="saturday-routine-title" class="text-xl font-bold mb-4"></h3>
+            <table class="w-full text-left table-auto">
+              <thead>
+                <tr>
+                  <th class="px-4 py-2">সময়</th>
+                  <th class="px-4 py-2">কার্যক্রম</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="border px-4 py-2">6:00 – 6:15 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">ঘুম থেকে ওঠা + ফ্রেশ</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">6:15 – 7:15 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">হালকা পড়াশোনা / রিভিউ</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">7:15 – 8:00 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">নাস্তা</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">8:00 – 9:30 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">নতুন স্কিল শেখা</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">9:30 – 10:00 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">ইংরেজি শেখা</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">10:00 – 11:00 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">YouTube ভিডিও তৈরি</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">11:00 – 1:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">বই পড়া / রিভিশন</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">1:00 – 3:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">লাঞ্চ + বিকেলের ন্যাপ</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">3:30 – 5:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">স্কিল প্যাকটিস / প্রজেক্ট</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">5:00 – 6:20 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">নতুন স্কিল শেখা</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">6:30 – 10:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">গভীর পড়াশোনা / প্রজেক্ট</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">10:00 – 10:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">রিল্যাক্স / ফ্রি টাইম</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">11:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">ঘুম</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+<div id="sunday-routine" class="routine-container hidden">
+            <h3 id="sunday-routine-title" class="text-xl font-bold mb-4"></h3>
+            <table class="w-full text-left table-auto">
+              <thead>
+                <tr>
+                  <th class="px-4 py-2">সময়</th>
+                  <th class="px-4 py-2">কার্যক্রম</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="border px-4 py-2">6:00 – 6:15 AM</td>
+                  <td class="border px-4 py-2">ঘুম থেকে ওঠা + ফ্রেশ</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">6:15 – 7:15 AM</td>
+                  <td class="border px-4 py-2">হালকা পড়াশোনা / রিভিউ</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">7:15 – 8:00 AM</td>
+                  <td class="border px-4 py-2">নাস্তা</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">8:00 – 9:30 AM</td>
+                  <td class="border px-4 py-2">নতুন স্কিল শেখা</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">9:30 – 10:00 AM</td>
+                  <td class="border px-4 py-2">ইংরেজি শেখা</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">10:00 – 11:00 AM</td>
+                  <td class="border px-4 py-2">YouTube ভিডিও তৈরি</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">11:00 – 1:00 PM</td>
+                  <td class="border px-4 py-2">বই পড়া / রিভিশন</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">1:00 – 3:00 PM</td>
+                  <td class="border px-4 py-2">লাঞ্চ + বিকেলের ন্যাপ</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">3:30 – 5:00 PM</td>
+                  <td class="border px-4 py-2">স্কিল প্যাকটিস / প্রজেক্ট</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">5:00 – 6:20 PM</td>
+                  <td class="border px-4 py-2">নতুন স্কিল শেখা</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">6:30 – 10:00 PM</td>
+                  <td class="border px-4 py-2">গভীর পড়াশোনা / প্রজেক্ট</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">10:00 – 10:30 PM</td>
+                  <td class="border px-4 py-2">রিল্যাক্স / ফ্রি টাইম</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">11:00 PM</td>
+                  <td class="border px-4 py-2">ঘুম</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+<div id="monday-routine" class="routine-container hidden">
+            <h3 id="monday-routine-title" class="text-xl font-bold mb-4"></h3>
+            <table class="w-full text-left table-auto">
+              <thead>
+                <tr>
+                  <th class="px-4 py-2">সময়</th>
+                  <th class="px-4 py-2">কাজ</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">6:00 – 6:15 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">ঘুম থেকে ওঠা + ফ্রেশ</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">6:15 – 7:15 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">হালকা পড়াশোনা / রিভিউ</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">7:15 – 7:30 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">নাস্তা</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">7:30 AM – 2:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">কলেজ (Principle of Finance, Management, Principle of Accounting, History of Bangladesh, Introduction to Business + ব্রেক)</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">2:30 – 3:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">গোসল + ফ্রেশ</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">3:00 – 3:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">লাঞ্চ</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">3:30 – 4:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">কলেজের পড়া রিভিশন</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">4:30 – 5:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">হালকা বিরতি / চা</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">5:00 – 6:20 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">নতুন স্কিল শেখা (ICT / প্রজেক্ট)</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">6:30 – 7:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">Marketing – গভীর পড়াশোনা</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">7:30 – 8:15 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">Finance – গভীর পড়াশোনা</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">8:15 – 8:20 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">হালকা বিরতি</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">8:20 – 9:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">Accounting – গভীর পড়াশোনা</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">9:00 – 9:40 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">Introduction to Business – গভীর পড়াশোনা</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">9:40 – 10:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">Economics / Project – প্রয়োগ</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">10:30 – 11:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">রিল্যাক্স / ফ্রি টাইম</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">11:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">ঘুম</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+<div id="tuesday-routine" class="routine-container hidden">
+            <h3 id="tuesday-routine-title" class="text-xl font-bold mb-4"></h3>
+            <table class="w-full text-left table-auto">
+              <thead>
+                <tr>
+                  <th class="px-4 py-2">সময়</th>
+                  <th class="px-4 py-2">কাব</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">6:00 – 6:15 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">ঘুম থেকে ওঠা + ফ্রেশ</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">6:15 – 7:15 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">হালকা পড়াশোনা / রিভিউ</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">7:15 – 7:30 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">নাস্তা</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">7:30 AM – 2:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">কলেজ (Marketing, Finance, Accounting, Economics, ICT + ব্রেক)</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">2:30 – 3:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">গোসল + ফ্রেশ</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">3:00 – 3:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">লাঞ্চ</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">3:30 – 4:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">কলেজের পড়া রিভিশন</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">4:30 – 5:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">হালকা বিরতি / চা / হাঁটা</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">5:00 – 6:20 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">নতুন স্কিল শেখা (ICT / প্রজেক্ট)</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">6:30 – 7:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">Marketing – গভীর পড়াশোনা</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">7:30 – 8:15 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">Finance – গভীর পড়াশোনা</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">8:15 – 8:20 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">হালকা বিরতি</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">8:20 – 9:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">Management – গভীর পড়াশোনা</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">9:00 – 9:40 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">Marketing – গভীর পড়াশোনা</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">9:40 – 10:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">Project / Skill প্রয়োগ</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">10:30 – 11:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">রিল্যাক্স / ফ্রি টাইম</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">11:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">ঘুম</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+<div id="wednesday-routine" class="routine-container hidden">
+            <h3 id="wednesday-routine-title" class="text-xl font-bold mb-4"></h3>
+            <table class="w-full text-left table-auto">
+              <thead>
+                <tr>
+                  <th class="px-4 py-2">সময়</th>
+                  <th class="px-4 py-2">কাব</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">6:00 – 6:15 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">ঘুম থেকে ওঠা + ফ্রেশ</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">6:15 – 7:15 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">হালকা পড়াশোনা / রিভিউ</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">7:15 – 7:30 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">নাস্তা</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">8:30 AM – 2:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">কলেজ (Accounting, Finance, Management, Marketing + ব্রেক)</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">2:30 – 3:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">গোসল + ফ্রেশ</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">3:00 – 3:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">লাঞ্চ</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">3:30 – 4:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">কলেজের পড়া রিভিশন</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">4:30 – 5:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">হালকা বিরতি / চা</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">5:00 – 6:20 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">নতুন স্কিল শেখা</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">6:30 – 7:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">Accounting – গভীর পড়াশোনা</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">7:30 – 8:15 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">Finance – গভীর পড়াশোনা</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">8:15 – 8:20 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">হালকা বিরতি</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">8:20 – 9:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">Management – গভীর পড়াশোনা</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">9:00 – 9:40 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">Marketing – গভীর পড়াশোনা</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">9:40 – 10:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">Project / Skill প্রয়োগ</td>
+                </tr>
+                <tr class="bg-row-dark dark:bg-gray-700">
+                  <td class="border px-4 py-2">10:30 – 11:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">রিল্যাক্স / ফ্রি টাইম</td>
+                </tr>
+                <tr class="bg-row-light dark:bg-gray-800">
+                  <td class="border px-4 py-2">11:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">ঘুম</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+<div id="thursday-routine" class="routine-container hidden">
+            <h3 id="thursday-routine-title" class="text-xl font-bold mb-4"></h3>
+            <table class="w-full text-left table-auto">
+              <thead>
+                <tr>
+                  <th class="px-4 py-2">সময়</th>
+                  <th class="px-4 py-2">কার্যক্রম</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="border px-4 py-2">6:00 – 6:15 AM</td>
+                  <td class="border px-4 py-2">ঘুম থেকে ওঠা + ফ্রেশ</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">6:15 – 7:15 AM</td>
+                  <td class="border px-4 py-2">হালকা পড়াশোনা / রিভিউ</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">7:15 – 7:30 AM</td>
+                  <td class="border px-4 py-2">নাস্তা</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">7:30 AM – 2:30 PM</td>
+                  <td class="border px-4 py-2">কলেজ (ICT, Finance, Accounting, Introduction to Business, Economics + ব্রেক)</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">2:30 – 3:00 PM</td>
+                  <td class="border px-4 py-2">গোসল + ফ্রেশ</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">3:00 – 3:30 PM</td>
+                  <td class="border px-4 py-2">লাঞ্চ</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">3:30 – 4:30 PM</td>
+                  <td class="border px-4 py-2">কলেজের পড়া রিভিশন</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">4:30 – 5:00 PM</td>
+                  <td class="border px-4 py-2">হালকা বিরতি / চা / হাঁটা</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">5:00 – 6:20 PM</td>
+                  <td class="border px-4 py-2">নতুন স্কিল শেখা</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">6:30 – 7:30 PM</td>
+                  <td class="border px-4 py-2">ICT – গভীর পড়াশোনা</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">7:30 – 8:15 PM</td>
+                  <td class="border px-4 py-2">Finance – গভীর পড়াশোনা</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">8:15 – 8:20 PM</td>
+                  <td class="border px-4 py-2">হালকা বিরতি</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">8:20 – 9:00 PM</td>
+                  <td class="border px-4 py-2">Accounting – গভীর পড়াশোনা</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">9:00 – 9:40 PM</td>
+                  <td class="border px-4 py-2">Introduction to Business – গভীর পড়াশোনা</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">9:40 – 10:30 PM</td>
+                  <td class="border px-4 py-2">Economics / Project – প্রয়োগ</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">10:30 – 11:00 PM</td>
+                  <td class="border px-4 py-2">রিল্যাক্স / ফ্রি টাইম</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">11:00 PM</td>
+                  <td class="border px-4 py-2">ঘুম</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+<div id="friday-routine" class="routine-container hidden">
+            <h3 id="friday-routine-title" class="text-xl font-bold mb-4"></h3>
+            <table class="w-full text-left table-auto">
+              <thead>
+                <tr>
+                  <th class="px-4 py-2">সময়</th>
+                  <th class="px-4 py-2">কার্যক্রম</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="border px-4 py-2">6:00 – 6:15 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">ঘুম থেকে ওঠা + ফ্রেশ</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">6:15 – 7:15 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">হালকা পড়া / হালকা রিভিউ</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">7:15 – 8:00 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">নাস্তা</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">8:00 – 9:30 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">নতুন স্কিল শেখা</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">9:30 – 10:00 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">ইংরেজি শেখা</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">10:00 – 11:00 AM</td>
+                  <td class="border px-4 py-2" contenteditable="true">YouTube ভিডিও তৈরি</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">11:00 – 12:45 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">লাঞ্চ + গোসল + Jumma Namaz</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">1:00 – 2:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">বই পড়া / রিভিশন</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">3:00 – 3:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">হালকা ন্যাপ / বিশ্রাম</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">3:30 – 5:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">স্কিল প্যাকটিস / প্রজেক্ট</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">5:00 – 6:20 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">বই পড়া / নতুন স্কিল প্রয়োগ</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">6:30 – 7:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">গভীর পড়াশোনা</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">10:00 – 10:30 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">রিল্যাক্স / হালকা ইউটিউব / গান</td>
+                </tr>
+                <tr>
+                  <td class="border px-4 py-2">11:00 PM</td>
+                  <td class="border px-4 py-2" contenteditable="true">ঘুম</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+<div class="pt-8">
+    <h3 class="text-header-text text-lg font-bold leading-tight tracking-[-0.015em] pb-2">দৈনিক ডোপামিন চেকলিস্ট</h3>
+    <p>প্রতিদিন রাতে ৫ মিনিটে নিজের স্কোর দেবে (১ থেকে ৫ পর্যন্ত):</p>
+    <div class="bg-row-light dark:bg-gray-800 p-4 rounded-lg shadow-sm">
+        <table class="divide-y divide-gray-200 dark:divide-gray-700">
+            <thead>
+                <tr>
+                    <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">কাজ</th>
+                    <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">আজ করেছি?</th>
+                    <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">স্কোর</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="px-6 py-4">সকালে ১ ঘণ্টা ফোন ব্যবহার করিনি</td>
+                    <td class="px-6 py-4 whitespace-nowrap"><input type="checkbox" class="checklist-checkbox"></td>
+                    <td class="px-6 py-4 whitespace-nowrap"><input type="number" min="1" max="5" class="checklist-score w-16 text-center"></td>
+                </tr>
+                <tr>
+                    <td class="px-6 py-4">সকাল ও রাতে পড়ার সময় ১০০% মনোযোগ</td>
+                    <td class="px-6 py-4 whitespace-nowrap"><input type="checkbox" class="checklist-checkbox"></td>
+                    <td class="px-6 py-4 whitespace-nowrap"><input type="number" min="1" max="5" class="checklist-score w-16 text-center"></td>
+                </tr>
+                <tr>
+                    <td class="px-6 py-4">কলেজে মনোযোগ + নোট সম্পূর্ণ করেছি</td>
+                    <td class="px-6 py-4 whitespace-nowrap"><input type="checkbox" class="checklist-checkbox"></td>
+                    <td class="px-6 py-4 whitespace-nowrap"><input type="number" min="1" max="5" class="checklist-score w-16 text-center"></td>
+                </tr>
+                <tr>
+                    <td class="px-6 py-4">দিনে ২০ মিনিট ব্যায়াম / হাঁটা</td>
+                    <td class="px-6 py-4 whitespace-nowrap"><input type="checkbox" class="checklist-checkbox"></td>
+                    <td class="px-6 py-4 whitespace-nowrap"><input type="number" min="1" max="5" class="checklist-score w-16 text-center"></td>
+                </tr>
+                <tr>
+                    <td class="px-6 py-4">অপ্রয়োজনীয় স্ক্রল এড়িয়ে চলেছি</td>
+                    <td class="px-6 py-4 whitespace-nowrap"><input type="checkbox" class="checklist-checkbox"></td>
+                    <td class="px-6 py-4 whitespace-nowrap"><input type="number" min="1" max="5" class="checklist-score w-16 text-center"></td>
+                </tr>
+                <tr>
+                    <td class="px-6 py-4">রাতে রিফ্লেকশন লিখেছি</td>
+                    <td class="px-6 py-4 whitespace-nowrap"><input type="checkbox" class="checklist-checkbox"></td>
+                    <td class="px-6 py-4 whitespace-nowrap"><input type="number" min="1" max="5" class="checklist-score w-16 text-center"></td>
+                </tr>
+                <tr>
+                    <td class="px-6 py-4">ঘুমানোর আগে স্ক্রিন অফ ৩০ মিনিট</td>
+                    <td class="px-6 py-4 whitespace-nowrap"><input type="checkbox" class="checklist-checkbox"></td>
+                    <td class="px-6 py-4 whitespace-nowrap"><input type="number" min="1" max="5" class="checklist-score w-16 text-center"></td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="mt-4 text-right">
+            <span class="text-lg font-bold">মোট স্কোর: <span id="total-checklist-score">0</span></span>
+        </div>    </div>
+
+    <div class="mt-4 p-4 bg-row-light dark:bg-gray-800 rounded-lg shadow-sm">
+        <h4 class="text-md font-semibold mb-2">স্কোর ব্যাখ্যা:</h4>
+        <p id="score-25-30" class="text-blue-500">🔵 25–30 = একদম ব্যালেন্সড ডোপামিন</p>
+        <p id="score-20-25" class="text-green-500">🟢 20–25 = ভালো, মনোযোগ টিকছে</p>
+        <p id="score-15-20" class="text-yellow-500">🟡 15–20 = মাঝারি, কিছু অংশ ঠিক করতে হবে</p>
+        <p id="score-below-15" class="text-red-500">🔴 নিচে 15 = ডোপামিন ইমব্যালান্স, পরের দিন স্ক্রিন কমাও</p>
+    </div>
+</div>
+</div>
+<div class="pt-6">
+
+</div>
+</div>
+
+</div>
+</div>
+</div>
+  <script src="script.js"></script>
+</body></html>
